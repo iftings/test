@@ -1,0 +1,854 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Build Websites 10x Faster with UI Tools & AI Agents - Creative Tim</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- Top Banner -->
+  <div class="top-banner" id="topBanner">
+    <div class="container">
+      <p>Be Strong in 2025: <strong>Unlock the All-Access Pass - 80% OFF!</strong> Don't Miss Out!</p>
+      <button class="btn-primary-sm">Get Now</button>
+      <button class="close-banner" id="closeBanner">×</button>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="#" class="logo">
+        <svg width="32" height="32" viewBox="0 0 32 32" fill="currentColor">
+          <rect x="4" y="4" width="10" height="10" rx="2"/>
+          <rect x="18" y="4" width="10" height="10" rx="2"/>
+          <rect x="4" y="18" width="10" height="10" rx="2"/>
+          <rect x="18" y="18" width="10" height="10" rx="2"/>
+        </svg>
+        <span>Creative<br>Tim</span>
+      </a>
+
+      <button class="mobile-toggle" id="mobileToggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="nav-menu" id="navMenu">
+        <!-- Services Dropdown -->
+        <li class="nav-item dropdown">
+          <a href="#" class="nav-link">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M8 2l6 4v8H2V6l6-4z"/></svg>
+            Services
+            <svg class="dropdown-arrow" width="12" height="12" viewBox="0 0 12 12" fill="currentColor"><path d="M6 8L2 4h8L6 8z"/></svg>
+          </a>
+          <div class="dropdown-menu">
+            <div class="dropdown-content">
+              <div class="dropdown-section">
+                <h6>Featured Products</h6>
+                <a href="#" class="vibrate-item" data-product="1">Creative AI</a>
+                <a href="#" class="vibrate-item" data-product="2">Soft UI Dashboard Pro Tailwind</a>
+                <a href="#" class="vibrate-item" data-product="3">Material Dashboard 3 PRO React</a>
+              </div>
+            </div>
+          </div>
+        </li>
+
+        <!-- Packages Dropdown -->
+        <li class="nav-item dropdown">
+          <a href="#" class="nav-link">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><rect width="16" height="16" rx="2"/></svg>
+            Packages
+            <svg class="dropdown-arrow" width="12" height="12" viewBox="0 0 12 12" fill="currentColor"><path d="M6 8L2 4h8L6 8z"/></svg>
+          </a>
+          <div class="dropdown-menu mega-menu">
+            <div class="dropdown-content">
+              <div class="dropdown-section">
+                <h6>Available Plans</h6>
+                <a href="#" class="vibrate-item" data-plan="club">Most Popular - Creative Tim Club ($349)</a>
+                <a href="#" class="vibrate-item" data-plan="pro">Professional Bundle ($199)</a>
+                <a href="#" class="vibrate-item" data-plan="business">Business Starter ($99)</a>
+              </div>
+            </div>
+          </div>
+        </li>
+
+        <!-- Free Software Dropdown -->
+        <li class="nav-item dropdown">
+          <a href="#" class="nav-link">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><circle cx="8" cy="8" r="6"/></svg>
+            Free Software
+            <svg class="dropdown-arrow" width="12" height="12" viewBox="0 0 12 12" fill="currentColor"><path d="M6 8L2 4h8L6 8z"/></svg>
+          </a>
+          <div class="dropdown-menu">
+            <div class="dropdown-content">
+              <div class="dropdown-section">
+                <h6>Open Source UI Tools</h6>
+                <a href="#" class="vibrate-item" data-product="7">Material Dashboard 3</a>
+                <a href="#" class="vibrate-item" data-product="8">Material Dashboard Shadcn</a>
+                <a href="#" class="vibrate-item" data-product="9">Galichat</a>
+              </div>
+            </div>
+          </div>
+        </li>
+
+        <!-- Why Choose Us? -->
+        <li class="nav-item">
+          <a href="#" class="nav-link" id="whyChooseUsLink">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M8 2L2 6v8h12V6L8 2z"/></svg>
+            Why Choose Us?
+          </a>
+        </li>
+
+        <!-- Contact -->
+        <li class="nav-item">
+          <a href="#" class="nav-link" id="contactLink">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><circle cx="8" cy="6" r="3"/><path d="M2 14c0-3 2.5-5 6-5s6 2 6 5"/></svg>
+            Contact
+          </a>
+        </li>
+
+        <!-- Request a Quote Button -->
+        <li class="nav-item">
+          <a href="#" class="nav-link quote-btn" id="quoteBtn">
+            Request a Quote
+          </a>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-content">
+        <span class="hero-badge">Creative Tim Club</span>
+        <h1 class="hero-title">Build Websites 10x Faster with UI Tools & AI Agents.</h1>
+        <p class="hero-description">
+          Templates and Dashboards built with the power of AI and Tailwind CSS, React, Next.js and Laravel.
+          Automate your workflow with n8n Templates.
+        </p>
+        <button class="hero-quote-btn" id="heroQuoteBtn">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor">
+            <path d="M2 5c0-1.1.9-2 2-2h12c1.1 0 2 .9 2 2v10c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V5zm2 0v10h12V5H4zm2 2h8v2H6V7zm0 3h8v2H6v-2z"/>
+          </svg>
+          Quote Now
+        </button>
+      </div>
+      <div class="hero-cards">
+        <div class="hero-card card-1">
+          <img src="https://www.framer.com/creators-assets/_next/image/?url=https%3A%2F%2Fy4pdgnepgswqffpt.public.blob.vercel-storage.com%2Ftemplates%2F46785%2FShot_1-1L3uphg9UZL0pz7noVa2Ah5BU0YqWo.jpg&w=3840&q=100" alt="Landing Page Example">
+        </div>
+        <div class="hero-card card-2">
+          <img src="https://flatlogic.com/blog/wp-content/uploads/2019/11/Screen-Shot-2019-11-22-at-9.01.38-AM-1024x585.png" alt="Dashboard Example">
+        </div>
+        <div class="hero-card card-3">
+          <img src="https://assets.justinmind.com/wp-content/uploads/2019/10/shoe-ecommerce-app-shopping-cart-example.png" alt="Shopping Cart Example">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Logo Bar 1 - After Hero -->
+  <section class="logo-bar-section">
+    <div class="container">
+      <div class="logo-bar" id="logoBar1">
+        <div class="logo-item">
+          <img src="https://irp.cdn-website.com/03995326/dms3rep/multi/Logo_Google_Analytics.svg.png" alt="Google Analytics" height="40">
+        </div>
+        <div class="logo-item">
+          <img src="https://www.numinix.ca/images/linked-in-ad-management.png" alt="LinkedIn Ads" height="40">
+        </div>
+        <div class="logo-item">
+          <img src="https://www.claravine.com/wp-content/uploads/2022/08/Meta-e1718649514481.png" alt="Meta Ads" height="50">
+        </div>
+        <div class="logo-item">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Google_Ads_logo.svg/961px-Google_Ads_logo.svg.png" alt="Google Ads" height="50">
+        </div>
+        <div class="logo-item">
+          <img src="https://cdn.iconscout.com/icon/free/png-256/free-artificial-intelligence-logo-icon-download-in-svg-png-gif-file-formats--ai-brain-technology-pack-science-icons-1721044.png" alt="AI LLM" height="40">
+        </div>
+        <div class="logo-item">
+          <img src="https://vectorseek.com/wp-content/uploads/2023/09/Ads-Of-The-World-Logo-Vector.svg-.png" alt="Ads of the World" height="40">
+        </div>
+      </div>
+      <div class="logo-bar-dots" id="logoBar1Dots"></div>
+    </div>
+  </section>
+
+  <!-- Club Promotion -->
+  <section class="club-promo">
+    <div class="container">
+      <h2 class="section-title">Stay Strong This Year | 80% OFF</h2>
+      <h3 class="section-subtitle">Creative Tim Club</h3>
+      <p class="section-description">
+        Take your workflow to new heights by joining our exclusive club for access to all our current and future products.
+      </p>
+      <p class="small-text">* one time payment - no hidden fees, no subscription</p>
+
+      <div class="pricing-slider-wrapper">
+        <div class="pricing-cards-container" id="pricingCardsContainer">
+          <!-- Most Popular -->
+          <div class="pricing-card">
+            <div class="pricing-badge">Most Popular</div>
+            <h4>Creative Tim Club</h4>
+            <p>Get all our Premium Products</p>
+            <div class="pricing">
+              <span class="old-price">$1,750</span>
+              <span class="new-price">$349</span>
+            </div>
+            <button class="btn-gold" onclick="alert('Thank you for your interest! Redirecting to checkout...')">BUY NOW</button>
+            <ul class="features">
+              <li>Access right now to all our Premium Products</li>
+              <li>Access to all our Future Products</li>
+              <li>Company License</li>
+              <li>Free Updates Forever</li>
+              <li>Premium Support</li>
+            </ul>
+          </div>
+
+          <!-- Professional -->
+          <div class="pricing-card">
+            <div class="pricing-badge pricing-badge-blue">Professional</div>
+            <h4>Professional Bundle</h4>
+            <p>Perfect for growing teams</p>
+            <div class="pricing">
+              <span class="old-price">$999</span>
+              <span class="new-price">$199</span>
+            </div>
+            <button class="btn-gold" onclick="alert('Thank you for your interest! Redirecting to checkout...')">BUY NOW</button>
+            <ul class="features">
+              <li>Access to 10 Premium Products</li>
+              <li>Priority Email Support</li>
+              <li>Commercial License</li>
+              <li>Free Updates for 1 Year</li>
+              <li>Documentation & Tutorials</li>
+            </ul>
+          </div>
+
+          <!-- Business -->
+          <div class="pricing-card">
+            <div class="pricing-badge pricing-badge-green">Business</div>
+            <h4>Business Starter</h4>
+            <p>Great for small businesses</p>
+            <div class="pricing">
+              <span class="old-price">$499</span>
+              <span class="new-price">$99</span>
+            </div>
+            <button class="btn-gold" onclick="alert('Thank you for your interest! Redirecting to checkout...')">BUY NOW</button>
+            <ul class="features">
+              <li>Access to 5 Premium Products</li>
+              <li>Email Support</li>
+              <li>Personal License</li>
+              <li>Free Updates for 6 Months</li>
+              <li>Getting Started Guide</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="slider-dots" id="pricingDots"></div>
+    </div>
+  </section>
+
+  <!-- Featured Products -->
+  <section class="products" id="featuredProducts">
+    <div class="container">
+      <h2 class="section-title">Featured Products</h2>
+      <div class="slider-wrapper">
+        <div class="products-grid featured-grid" id="productsGrid">
+          <!-- Product 1 -->
+          <div class="product-card featured-card">
+            <div class="product-info">
+              <h4>Creative AI</h4>
+              <p>Create stunning Landing Pages & Dashboards</p>
+              <span class="price">$19/month</span>
+            </div>
+          </div>
+
+          <!-- Product 2 -->
+          <div class="product-card featured-card">
+            <div class="product-info">
+              <h4>Soft UI Dashboard Pro Tailwind</h4>
+              <p>Premium TailwindCSS Dashboard</p>
+              <span class="price">$59</span>
+            </div>
+          </div>
+
+          <!-- Product 3 -->
+          <div class="product-card featured-card">
+            <div class="product-info">
+              <h4>Material Dashboard 3 PRO React</h4>
+              <p>Premium Material-UI & React Admin Template</p>
+              <span class="price">$89</span>
+            </div>
+          </div>
+
+          <!-- Product 4 -->
+          <div class="product-card featured-card">
+            <div class="product-info">
+              <h4>Astro UI Kit Pro</h4>
+              <p>Modern Astro Framework Dashboard</p>
+              <span class="price">$79</span>
+            </div>
+          </div>
+
+          <!-- Product 5 -->
+          <div class="product-card featured-card">
+            <div class="product-info">
+              <h4>Laravel Dashboard Ultimate</h4>
+              <p>Full-Stack Laravel Admin Panel</p>
+              <span class="price">$99</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+      <div class="slider-dots" id="featuredDots"></div>
+    </div>
+  </section>
+
+  <!-- Book Section -->
+  <section class="book-section">
+    <div class="container">
+      <div class="book-content">
+        <h2>Roots of UI/UX Design - Book</h2>
+        <p>Want to learn UI/UX? With 322 Pages of Insights and Practical Examples, Figma Files, and useful AI Prompts, this book helps you create intuitive digital experiences.</p>
+        <button class="btn-dark">Get the book</button>
+      </div>
+      <div class="book-image-container">
+        <img src="https://res.cloudinary.com/upwork-cloud/image/upload/c_scale,w_1000/v1691919554/catalog/1690656540765532160/qauaclm4p9a9kumwfq3t.jpg" alt="UI/UX Design Book Preview" class="book-image">
+      </div>
+    </div>
+  </section>
+
+  <!-- Open Source UI Tools -->
+  <section class="products open-source">
+    <div class="container">
+      <h2 class="section-title">Open Source UI Tools</h2>
+      <div class="slider-wrapper">
+        <div class="products-grid" id="openSourceGrid">
+          <!-- Product 7 -->
+          <div class="product-card" data-id="7" data-title="Material Dashboard 3" data-description="Free Bootstrap 5 Material Admin" data-price="FREE" data-rating="4.90/5" data-downloads="429,554" data-license="MIT" data-features='["50+ Components","Bootstrap 5","Material Design","Responsive layout","Open source"]'>
+            <div class="product-image gradient-blue">
+              <img src="https://static.vecteezy.com/system/resources/previews/045/374/275/non_2x/set-of-ui-ux-gui-screens-booking-app-flat-design-template-for-mobile-apps-responsive-website-wireframes-web-design-ui-kit-booking-dashboard-vector.jpg" alt="Responsive UI Kit" style="width: 100%; height: 100%; object-fit: cover; position: absolute; top: 0; left: 0;">
+              <div class="product-badge">
+                <svg width="12" height="12" viewBox="0 0 12 12" fill="currentColor"><circle cx="6" cy="6" r="6"/></svg>
+                429,554
+              </div>
+              <div class="product-rating">★ 4.90/5</div>
+            </div>
+            <div class="product-info">
+              <h4>Material Dashboard 3</h4>
+              <p>Free Bootstrap 5 Material Admin</p>
+              <span class="price free">FREE</span>
+            </div>
+          </div>
+
+          <!-- Product 8 -->
+          <div class="product-card" data-id="8" data-title="Material Dashboard Shadcn" data-description="Open Source Shadcn/ui & Tailwind CSS Dashboard with modern components and dark mode support" data-price="FREE" data-rating="5.00/5" data-downloads="145" data-license="MIT" data-features='["Shadcn/ui components","TailwindCSS 3.0","TypeScript support","Modern design","Dark/Light mode","Open source"]'>
+            <div class="product-image gradient-dark">
+              <img src="https://miro.medium.com/v2/resize:fit:1400/1*vkfI6kEda42s78OnPdRNHg.png" alt="Shadcn Dashboard" style="width: 100%; height: 100%; object-fit: cover; position: absolute; top: 0; left: 0;">
+              <div class="product-badge">
+                <svg width="12" height="12" viewBox="0 0 12 12" fill="currentColor"><circle cx="6" cy="6" r="6"/></svg>
+                145
+              </div>
+              <div class="product-rating">★ 5.00/5</div>
+            </div>
+            <div class="product-info">
+              <h4>Material Dashboard Shadcn</h4>
+              <p>Open Source Shadcn/ui & Tailwind CSS</p>
+              <span class="price free">FREE</span>
+            </div>
+          </div>
+
+          <!-- Product 9 -->
+          <div class="product-card" data-id="9" data-title="Galichat" data-description="AI-powered chat agents that automate customer support and grow your business with intelligent automation" data-price="$19/month" data-rating="4.90/5" data-downloads="220,980" data-license="Commercial" data-features='["AI chat agents","Business automation","Multi-platform support","Analytics dashboard","API access","24/7 availability"]'>
+            <div class="product-image gradient-nature">
+              <img src="https://www.digitalsilk.com/wp-content/uploads/2020/08/ecommerce-website-design-insights.jpg" alt="AI Chat Platform" style="width: 100%; height: 100%; object-fit: cover; position: absolute; top: 0; left: 0;">
+              <div class="product-badge">
+                <svg width="12" height="12" viewBox="0 0 12 12" fill="currentColor"><circle cx="6" cy="6" r="6"/></svg>
+                220,980
+              </div>
+              <div class="product-rating">★ 4.90/5</div>
+            </div>
+            <div class="product-info">
+              <h4>Galichat</h4>
+              <p>AI Agents that Grow Your Business</p>
+              <span class="price">$19/month</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+      <div class="slider-dots" id="opensourceDots"></div>
+    </div>
+  </section>
+
+  <!-- Latest Products -->
+  <section class="products latest">
+    <div class="container">
+      <h2 class="section-title">Latest Products</h2>
+      <div class="slider-wrapper">
+        <div class="products-grid" id="latestGrid">
+          <!-- Product 13 -->
+          <div class="product-card" data-id="13" data-title="Soft UI Dashboard Pro Tailwind" data-description="Premium TailwindCSS Dashboard with modern soft UI design and advanced components" data-price="$59" data-rating="5.00/5" data-downloads="232" data-license="Commercial" data-features='["Latest TailwindCSS 3.0","Modern soft UI components","Dark mode support","Fully responsive","Premium support","Regular updates"]'>
+            <div class="product-image gradient-purple">
+              <img src="https://cdn.designsmaz.com/wp-content/uploads/responsive-admin-dashboard-templates/adminto-responsive-admin-dashboard.jpg" alt="Soft UI Dashboard" style="width: 100%; height: 100%; object-fit: cover; position: absolute; top: 0; left: 0;">
+              <div class="product-badge">
+                <svg width="12" height="12" viewBox="0 0 12 12" fill="currentColor"><circle cx="6" cy="6" r="6"/></svg>
+                232
+              </div>
+              <div class="product-rating">★ 5.00/5</div>
+            </div>
+            <div class="product-info">
+              <h4>Soft UI Dashboard Pro Tailwind</h4>
+              <p>Premium TailwindCSS Dashboard</p>
+              <span class="price">$59</span>
+            </div>
+          </div>
+
+          <!-- Product 14 -->
+          <div class="product-card" data-id="14" data-title="Ultimate n8n Workflow Templates Collection" data-description="Supercharge Your Business Automation with 200+ Ready-to-Use Workflows for n8n automation platform" data-price="$149" data-rating="5.00/5" data-downloads="10" data-license="Commercial" data-features='["200+ workflow templates","Business automation","Marketing automation","E-commerce workflows","CRM integration","Documentation included","Regular updates"]'>
+            <div class="product-image gradient-dark">
+              <img src="https://assets.justinmind.com/wp-content/uploads/2019/10/shoe-ecommerce-app-shopping-cart-example.png" alt="n8n Workflows" style="width: 100%; height: 100%; object-fit: cover; position: absolute; top: 0; left: 0;">
+              <div class="product-badge">
+                <svg width="12" height="12" viewBox="0 0 12 12" fill="currentColor"><circle cx="6" cy="6" r="6"/></svg>
+                10
+              </div>
+              <div class="product-rating">★ 5.00/5</div>
+            </div>
+            <div class="product-info">
+              <h4>Ultimate n8n Workflow Templates Collection</h4>
+              <p>Supercharge Your Business Automation with 200+ Ready-to-Use Workflows!</p>
+              <span class="price">$149</span>
+            </div>
+          </div>
+
+          <!-- Product 15 -->
+          <div class="product-card" data-id="15" data-title="Material Dashboard 2 React" data-description="Free Material-UI & React Admin Template with modern design and comprehensive component library" data-price="FREE" data-rating="4.90/5" data-downloads="220,980" data-license="MIT" data-features='["Material-UI v5","React 18","Modern design system","Fully responsive","Component library","Open source","Community support"]'>
+            <div class="product-image gradient-blue">
+              <img src="https://colorlib.com/wp/wp-content/uploads/sites/2/kero-adnin-panel-template.jpg" alt="Material Dashboard React" style="width: 100%; height: 100%; object-fit: cover; position: absolute; top: 0; left: 0;">
+              <div class="product-badge">
+                <svg width="12" height="12" viewBox="0 0 12 12" fill="currentColor"><circle cx="6" cy="6" r="6"/></svg>
+                220,980
+              </div>
+              <div class="product-rating">★ 4.90/5</div>
+            </div>
+            <div class="product-info">
+              <h4>Material Dashboard 2 React</h4>
+              <p>Free Material-UI & React Admin Template</p>
+              <span class="price free">FREE</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="slider-dots" id="latestDots"></div>
+    </div>
+  </section>
+
+  <!-- Yearly Specials -->
+  <section class="yearly-specials">
+    <div class="container">
+      <h2>Yearly Specials Have Arrived!</h2>
+      <p>Amazing designs based on your favorite frontend and backend technologies await!</p>
+      <button class="btn-primary">Save up to 85%</button>
+    </div>
+  </section>
+
+  <!-- Logo Bar 2 - Before Footer -->
+  <section class="logo-bar-section partner-bar">
+    <div class="container">
+      <div class="logo-bar logo-bar-partners" id="logoBar2">
+        <div class="logo-item partner-logo">
+          <img src="https://www.edigitalagency.com.au/wp-content/uploads/new-Google-Partner-logo-png-large-size.png" alt="Google Partner" height="60">
+        </div>
+        <div class="logo-item partner-logo central-partner">
+          <img src="https://cdn.prod.website-files.com/656926f1d908a0ddd1a536c0/6695587ce1557f455412b115_hubspot-certified-partner-logo.png" alt="HubSpot Partner" height="60">
+        </div>
+        <div class="logo-item partner-logo">
+          <img src="https://www.level.agency/wp-content/uploads/2025/01/Met-Business-Partners.png" alt="Meta Business Partner" height="50">
+        </div>
+      </div>
+      <div class="logo-bar-dots" id="logoBar2Dots"></div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h4>Company</h4>
+          <a href="#">About Us</a>
+          <a href="#">Github</a>
+          <a href="#">Freebies</a>
+          <a href="#">Premium</a>
+          <a href="#">Blog</a>
+          <a href="#">Affiliate Program</a>
+          <a href="#">Creative Tim Club</a>
+        </div>
+        <div class="footer-col">
+          <h4>Help and Support</h4>
+          <a href="#">Knowledge Center</a>
+          <a href="#">Contact Us</a>
+          <a href="#">Premium Support</a>
+          <a href="#">Custom Development</a>
+          <a href="#">Terms & Conditions</a>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Licenses</a>
+          <a href="#">Illustrations</a>
+        </div>
+        <div class="footer-col">
+          <h4>Tailwind Resources</h4>
+          <a href="#">Admin & Dashboard Templates & Kits</a>
+          <a href="#">React & Tailwind Framework</a>
+          <a href="#">HTML & Tailwind Framework</a>
+          <a href="#">Figma Design System</a>
+          <a href="#">TW Cheatsheet</a>
+          <a href="#">TW Gradient Generator</a>
+          <a href="#">TW Components</a>
+        </div>
+        <div class="footer-col">
+          <h4>Developer Resources</h4>
+          <a href="#">GaliChat AI Assistant</a>
+          <a href="#">GPTs Collection</a>
+          <a href="#">ChatGPT Prompts</a>
+          <a href="#">AI Code Mentor</a>
+          <a href="#">Digital Ocean</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="social-icons">
+          <a href="#"><svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor"><path d="M10 2C5.6 2 2 5.6 2 10c0 3.5 2.3 6.5 5.5 7.6.4.1.5-.2.5-.4v-1.4c-2.2.5-2.7-1.1-2.7-1.1-.4-.9-.9-1.1-.9-1.1-.7-.5.1-.5.1-.5.8.1 1.2.8 1.2.8.7 1.2 1.9.9 2.3.7.1-.5.3-.9.5-1.1-1.8-.2-3.6-.9-3.6-4 0-.9.3-1.6.8-2.1-.1-.2-.4-1 .1-2.1 0 0 .7-.2 2.2.8.6-.2 1.3-.3 2-.3s1.4.1 2 .3c1.5-1 2.2-.8 2.2-.8.4 1.1.2 1.9.1 2.1.5.6.8 1.3.8 2.1 0 3.1-1.9 3.7-3.7 3.9.3.3.6.8.6 1.5v2.2c0 .2.1.5.5.4C15.7 16.5 18 13.5 18 10c0-4.4-3.6-8-8-8z"/></svg></a>
+          <a href="#"><svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor"><path d="M18 4.7c-.6.3-1.3.5-2 .6.7-.4 1.3-1.1 1.5-1.9-.7.4-1.4.7-2.2.8C14.7 3.5 13.8 3 12.8 3c-1.9 0-3.4 1.5-3.4 3.4 0 .3 0 .5.1.7-2.8-.1-5.3-1.5-7-3.5-.3.5-.5 1.1-.5 1.7 0 1.2.6 2.2 1.5 2.8-.5 0-1.1-.2-1.5-.4v.1c0 1.6 1.2 3 2.7 3.3-.3.1-.6.1-.9.1-.2 0-.4 0-.7-.1.4 1.4 1.7 2.4 3.2 2.4-1.2.9-2.7 1.5-4.3 1.5-.3 0-.5 0-.8-.1 1.5.9 3.2 1.5 5 1.5 6 0 9.3-5 9.3-9.3v-.4c.7-.5 1.3-1.1 1.7-1.8z"/></svg></a>
+          <a href="#"><svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor"><path d="M10 2c-4.4 0-8 3.6-8 8s3.6 8 8 8 8-3.6 8-8-3.6-8-8-8zm3.2 5.8h-1.3c-.5 0-.6.2-.6.6v.8h1.9l-.3 1.9h-1.6V16H9.4v-4.9H8V9.2h1.4v-1c0-1.4.9-2.2 2.1-2.2.6 0 1.1.1 1.3.1v1.7z"/></svg></a>
+          <a href="#"><svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor"><path d="M10 2c-4.4 0-8 3.6-8 8s3.6 8 8 8 8-3.6 8-8-3.6-8-8-8zm3.5 5.5h-1c-.8 0-1 .4-1 1V10h2l-.3 2H11.5v5H9.3V8h1.4v.8c.2-.4.7-.9 1.5-.9 1.6 0 1.9 1 1.9 2.4V14z"/></svg></a>
+          <a href="#"><svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor"><path d="M10 2c-4.4 0-8 3.6-8 8s3.6 8 8 8 8-3.6 8-8-3.6-8-8-8zm0 13c-2.8 0-5-2.2-5-5s2.2-5 5-5 5 2.2 5 5-2.2 5-5 5zm0-8c-1.7 0-3 1.3-3 3s1.3 3 3 3 3-1.3 3-3-1.3-3-3-3zm5-1.5c0 .4-.3.7-.7.7s-.7-.3-.7-.7.3-.7.7-.7.7.3.7.7z"/></svg></a>
+          <a href="#"><svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor"><path d="M16 2H4C2.9 2 2 2.9 2 4v12c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zM7.5 14H6V8h1.5v6zm-.8-6.9c-.5 0-.8-.3-.8-.8s.4-.8.8-.8.8.3.8.8-.3.8-.8.8zM14 14h-1.5v-3.2c0-.6 0-1.3-.8-1.3s-.9.6-.9 1.2V14H9.3V8h1.4v.8c.2-.4.7-.9 1.5-.9 1.6 0 1.9 1 1.9 2.4V14z"/></svg></a>
+          <a href="#"><svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor"><circle cx="10" cy="10" r="8"/></svg></a>
+        </div>
+        <p>© 2025 Creative Tim, all rights reserved. Made with ♥ for a better web.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Help Button -->
+  <div class="help-button" id="helpButton">
+    <div class="help-button-icon">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2zm1 15h-2v-2h2v2zm0-4h-2c0-3.2 3-3 3-5 0-1.1-.9-2-2-2s-2 .9-2 2H8c0-2.2 1.8-4 4-4s4 1.8 4 4c0 2.8-3 2.8-3 5z"/>
+      </svg>
+    </div>
+    <span class="help-button-text">How can we help you today?</span>
+  </div>
+
+  <!-- Product Modal -->
+  <div class="modal" id="productModal">
+    <div class="modal-content">
+      <button class="modal-close" id="closeProductModal">×</button>
+      <div class="modal-body" id="modalBody">
+        <div class="product-image modal-product-image gradient-purple" id="modalProductImage"></div>
+        <h2 class="modal-product-title" id="modalProductTitle">Product Title</h2>
+        <p class="modal-product-description" id="modalProductDescription">Product description</p>
+
+        <div class="modal-product-details">
+          <div class="modal-detail-item">
+            <h4>Price</h4>
+            <p class="price" id="modalProductPrice">$0</p>
+          </div>
+          <div class="modal-detail-item">
+            <h4>Rating</h4>
+            <p id="modalProductRating">★ 5.00/5</p>
+          </div>
+          <div class="modal-detail-item">
+            <h4>Downloads</h4>
+            <p id="modalProductDownloads">0</p>
+          </div>
+          <div class="modal-detail-item">
+            <h4>License</h4>
+            <p id="modalProductLicense">Commercial</p>
+          </div>
+        </div>
+
+        <div class="modal-product-features">
+          <h3>Features</h3>
+          <ul id="modalProductFeatures">
+            <li>Feature 1</li>
+          </ul>
+        </div>
+
+        <div class="modal-product-actions">
+          <button class="btn-dark" id="modalActionBtn">Buy Now</button>
+          <button class="btn-primary">Live Preview</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Chat Modal -->
+  <div class="modal chat-modal" id="chatModal">
+    <div class="modal-content chat-modal-content">
+      <div class="chat-header">
+        <div class="chat-header-info">
+          <h3>Creative Tim Support</h3>
+          <p>We're here to help!</p>
+        </div>
+        <button class="modal-close" id="closeChatModal">×</button>
+      </div>
+      <div class="chat-body" id="chatBody">
+        <div class="chat-message bot">
+          <div class="chat-avatar">CT</div>
+          <div class="chat-bubble">
+            <p>Hi! How can we help you today?</p>
+          </div>
+        </div>
+      </div>
+      <div class="chat-footer">
+        <input type="text" id="chatInput" placeholder="Type your message...">
+        <button class="chat-send" id="chatSend">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor">
+            <path d="M2 2l16 8-16 8V2z"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Chat Message Templates -->
+  <template id="userMessageTemplate">
+    <div class="chat-message user">
+      <div class="chat-avatar">U</div>
+      <div class="chat-bubble">
+        <p class="message-text"></p>
+      </div>
+    </div>
+  </template>
+
+  <template id="botMessageTemplate">
+    <div class="chat-message bot">
+      <div class="chat-avatar">CT</div>
+      <div class="chat-bubble">
+        <p class="message-text"></p>
+      </div>
+    </div>
+  </template>
+
+  <!-- Why Choose Us Modal -->
+  <div class="modal" id="whyChooseUsModal">
+    <div class="modal-content modal-large">
+      <button class="modal-close" id="closeWhyChooseUs">×</button>
+      <div class="modal-body">
+        <h2 class="modal-title">Why Choose Creative Tim?</h2>
+
+        <div class="value-props-grid">
+          <div class="value-prop-card">
+            <div class="value-prop-icon">
+              <svg width="48" height="48" viewBox="0 0 48 48" fill="currentColor">
+                <path d="M24 4l20 12v16L24 44 4 32V16L24 4z"/>
+              </svg>
+            </div>
+            <h3>Premium Quality</h3>
+            <p>All our products are crafted with attention to detail, using the latest technologies and best practices in web development.</p>
+          </div>
+
+          <div class="value-prop-card">
+            <div class="value-prop-icon">
+              <svg width="48" height="48" viewBox="0 0 48 48" fill="currentColor">
+                <circle cx="24" cy="24" r="20"/>
+              </svg>
+            </div>
+            <h3>Fast Support</h3>
+            <p>Get help when you need it with our dedicated support team. Premium members receive priority assistance.</p>
+          </div>
+
+          <div class="value-prop-card">
+            <div class="value-prop-icon">
+              <svg width="48" height="48" viewBox="0 0 48 48" fill="currentColor">
+                <rect x="8" y="8" width="32" height="32" rx="4"/>
+              </svg>
+            </div>
+            <h3>Regular Updates</h3>
+            <p>We continuously improve our products with new features, components, and compatibility updates.</p>
+          </div>
+
+          <div class="value-prop-card">
+            <div class="value-prop-icon">
+              <svg width="48" height="48" viewBox="0 0 48 48" fill="currentColor">
+                <path d="M24 8L8 16v16l16 8 16-8V16L24 8z"/>
+              </svg>
+            </div>
+            <h3>Trusted by 2M+ Developers</h3>
+            <p>Join millions of developers worldwide who trust Creative Tim for their UI needs.</p>
+          </div>
+        </div>
+
+        <div class="comparison-section">
+          <h3>How We Compare</h3>
+          <div class="comparison-chart">
+            <div class="comparison-chart-header">
+              <div class="chart-column chart-feature-column">
+                <div class="chart-header-cell feature-header">Features</div>
+              </div>
+              <div class="chart-column chart-creative-column">
+                <div class="chart-header-cell creative-header">
+                  <div class="header-icon">
+                    <svg width="32" height="32" viewBox="0 0 32 32" fill="currentColor">
+                      <rect x="4" y="4" width="10" height="10" rx="2"/>
+                      <rect x="18" y="4" width="10" height="10" rx="2"/>
+                      <rect x="4" y="18" width="10" height="10" rx="2"/>
+                      <rect x="18" y="18" width="10" height="10" rx="2"/>
+                    </svg>
+                  </div>
+                  <h4>Creative Tim</h4>
+                  <p>Best Value</p>
+                </div>
+              </div>
+              <div class="chart-column chart-other-column">
+                <div class="chart-header-cell other-header">
+                  <h4>Other Platforms</h4>
+                  <p>Typical Competitor</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="comparison-chart-body">
+              <div class="chart-row">
+                <div class="chart-cell feature-cell">
+                  <span class="feature-icon">📦</span>
+                  <span class="feature-name">Premium Components</span>
+                </div>
+                <div class="chart-cell creative-cell">
+                  <span class="check-icon">✓</span>
+                  <span class="cell-value">1000+</span>
+                </div>
+                <div class="chart-cell other-cell">
+                  <span class="cross-icon">○</span>
+                  <span class="cell-value limited">Limited</span>
+                </div>
+              </div>
+
+              <div class="chart-row">
+                <div class="chart-cell feature-cell">
+                  <span class="feature-icon">🔄</span>
+                  <span class="feature-name">Lifetime Updates</span>
+                </div>
+                <div class="chart-cell creative-cell">
+                  <span class="check-icon">✓</span>
+                  <span class="cell-value">Yes</span>
+                </div>
+                <div class="chart-cell other-cell">
+                  <span class="cross-icon">✗</span>
+                  <span class="cell-value limited">Subscription Only</span>
+                </div>
+              </div>
+
+              <div class="chart-row">
+                <div class="chart-cell feature-cell">
+                  <span class="feature-icon">🤖</span>
+                  <span class="feature-name">AI Integration</span>
+                </div>
+                <div class="chart-cell creative-cell">
+                  <span class="check-icon">✓</span>
+                  <span class="cell-value">Advanced</span>
+                </div>
+                <div class="chart-cell other-cell">
+                  <span class="cross-icon">○</span>
+                  <span class="cell-value limited">Basic</span>
+                </div>
+              </div>
+
+              <div class="chart-row">
+                <div class="chart-cell feature-cell">
+                  <span class="feature-icon">💎</span>
+                  <span class="feature-name">Premium Support</span>
+                </div>
+                <div class="chart-cell creative-cell">
+                  <span class="check-icon">✓</span>
+                  <span class="cell-value">24/7 Priority</span>
+                </div>
+                <div class="chart-cell other-cell">
+                  <span class="cross-icon">○</span>
+                  <span class="cell-value limited">Email Only</span>
+                </div>
+              </div>
+
+              <div class="chart-row">
+                <div class="chart-cell feature-cell">
+                  <span class="feature-icon">📚</span>
+                  <span class="feature-name">Documentation</span>
+                </div>
+                <div class="chart-cell creative-cell">
+                  <span class="check-icon">✓</span>
+                  <span class="cell-value">Complete</span>
+                </div>
+                <div class="chart-cell other-cell">
+                  <span class="cross-icon">○</span>
+                  <span class="cell-value limited">Partial</span>
+                </div>
+              </div>
+
+              <div class="chart-row highlight-row">
+                <div class="chart-cell feature-cell">
+                  <span class="feature-icon">💰</span>
+                  <span class="feature-name">Price</span>
+                </div>
+                <div class="chart-cell creative-cell highlight-cell">
+                  <span class="price-badge">One-time</span>
+                  <span class="cell-value price-value">$349</span>
+                </div>
+                <div class="chart-cell other-cell">
+                  <span class="price-badge recurring">Monthly</span>
+                  <span class="cell-value price-value">$50+/mo</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonials-section">
+          <h3>What Our Customers Say</h3>
+          <div class="testimonials-grid">
+            <div class="testimonial-card">
+              <div class="testimonial-stars">★★★★★</div>
+              <p>"Creative Tim's templates saved us months of development time. The quality is outstanding and the support is exceptional."</p>
+              <div class="testimonial-author">
+                <strong>Sarah Johnson</strong>
+                <span>CTO, TechStart Inc.</span>
+              </div>
+            </div>
+
+            <div class="testimonial-card">
+              <div class="testimonial-stars">★★★★★</div>
+              <p>"Best investment we made for our agency. The Creative Tim Club gives us access to everything we need."</p>
+              <div class="testimonial-author">
+                <strong>Michael Chen</strong>
+                <span>Founder, Digital Solutions</span>
+              </div>
+            </div>
+
+            <div class="testimonial-card">
+              <div class="testimonial-stars">★★★★★</div>
+              <p>"The AI-powered tools are game-changers. We're building projects 10x faster than before."</p>
+              <div class="testimonial-author">
+                <strong>Emily Rodriguez</strong>
+                <span>Lead Developer, WebCraft</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script crossorigin="anonymous" src="//unpkg.com/same-runtime/dist/index.global.js"></script>
+  <script src="main.js"></script>
+</body>
+
+</html>
